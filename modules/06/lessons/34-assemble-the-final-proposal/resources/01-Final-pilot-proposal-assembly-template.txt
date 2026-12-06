@@ -1,0 +1,55 @@
+AI Governance for Managers: Plan a Responsible AI Pilot — Lesson 34: Assemble the Final Proposal
+Resource: Final pilot proposal assembly template
+Purpose: Combine completed milestone artifacts into one sponsor-readable proposal without treating forecasts or unrun tests as results.
+
+Document name: [pilot proposal name]
+Version and preparation date: [ ]
+
+SPONSOR DECISION BRIEF
+Requested authorization: [bounded activity and stages being requested]
+Eligible work and exclusions: [ ]
+Human review and reserved decisions: [ ]
+Budget cap and budget owner: [ ]
+Approved start date, if authorized: [ ]
+Next decision date and decision maker: [ ]
+Conditions that must be met before each stage: [reference rollout gates]
+Open fields, their owners, and completion points: [ ]
+
+1. BUSINESS CASE
+Selected charter and workflow: [reference]
+Affected people and current friction: [ ]
+Baseline measures: [value, unit, denominator, collection window, source, owner for each]
+Alternatives, including a non-AI option: [ ]
+Forecast measures and assumptions: [separate from measured baseline]
+One-time costs: [ ]
+Recurring costs, including review and rework: [ ]
+Budget cap: [same authoritative field as sponsor brief]
+Benefit owner and method for confirming realized benefit: [ ]
+Charter attachment: [reference]
+
+2. RISK REGISTER
+For each material scenario, record: risk ID; scenario and consequence; owner; control and when it operates; observable evidence; linked evaluation test; rejection or escalation route; remaining risk; authority to accept remaining risk. Attach or reference the responsibility matrix. Keep operating limits that affect authorization visible in the main proposal.
+
+3. EVALUATION PLAN
+Permission-cleared ordinary, difficult, and out-of-scope cases: [reference]
+Independent quality criteria, scorer, and scoring record: [ ]
+Comparable manual and assisted processes: [describe full end-to-end effort]
+For every measure: [denominator, measurement window, owner, predeclared threshold, evidence location]
+Relevant segment reporting and small-sample limits: [ ]
+Control and failure-handling tests, including linked risk IDs: [ ]
+Material-change retest triggers: [ ]
+Observed results: [complete only after measurement]
+
+4. ROLLOUT CHECKLIST
+For each stage—readiness, offline testing, shadow use, limited live use, final decision—record: owner; required evidence; decision maker; decision record; permission to proceed. Add operating procedure, permitted inputs, access, review, records, handoff, participant instruction, monitoring owner, concern contacts, escalation route, manual fallback, pause authority, and closure actions for access, data, cost, and records. Attach or reference the full operating procedure and escalation rules.
+
+FINAL CONSISTENCY PASS
+[ ] Sponsor request matches charter and operating procedure.
+[ ] Every benefit links to baseline, assumptions, costs, measure, and owner.
+[ ] Every material risk links to owner, control, test, and rejection or escalation.
+[ ] Every stage links to evidence and an authorized decision maker.
+[ ] Budget, dates, eligible work, and role names agree throughout.
+[ ] Forecasts are identified as forecasts; unmeasured results remain blank.
+[ ] Open fields have owners and completion points.
+
+Verified course plan date: 2026-10-21

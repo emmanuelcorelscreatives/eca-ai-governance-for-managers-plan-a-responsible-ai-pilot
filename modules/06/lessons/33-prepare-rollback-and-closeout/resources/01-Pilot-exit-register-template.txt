@@ -1,0 +1,23 @@
+AI Governance for Managers: Plan a Responsible AI Pilot — Lesson 33: Prepare Rollback and Closeout
+Resource: Pilot exit register template
+Purpose: Assign and verify the actions needed for a pause, early end, or final pilot closeout.
+
+Create one row per action with these fields: Path (Pause, Stop, or Both); Action; Named owner and backup; When; Evidence required; Evidence location; State (Pending, In progress, Blocked, or Complete); Open item and due date.
+
+Operational handoff — Identify in-progress and new work; route it to the approved manual process; assign any stranded cases. Owner: service owner. Evidence: dated handoff check and confirmation that new work reaches the manual queue and can be completed there.
+
+Access — Disable pilot use and review accounts, service connections, temporary permissions, and pilot-only access. Owner: system owner. Evidence: dated access review, change record, and owned exceptions.
+
+Information — Locate pilot inputs, drafts, logs, exports, and copies. Apply organizational retention, deletion, and access rules. Owner: information owner. Evidence: location list and records of required retention or deletion actions.
+
+Costs — Reconcile incurred charges, outstanding commitments, and exit work; stop avoidable future charges when appropriate. Owner: budget owner. Evidence: dated reconciliation and records of cancellations or remaining obligations.
+
+Records — Preserve the exit decision, available evaluation results, review records, incident records, and open actions in an approved location. Owner: pilot owner. Evidence: record location and an owned open-item list.
+
+Pause check — Record what remains suspended, how access and information are controlled during the pause, and who has authority to decide on a restart. A pause does not itself authorize restart.
+
+Final-stop check — Confirm the handoff and closeout actions. Keep blocked items open with an owner and due date; do not treat closeout as permission to extend the pilot.
+
+Early-exit check — Confirm before pilot use that owners and backups can carry out these actions before day 30 and that the manual route is ready. Preserve only results actually available if the pilot ends early.
+
+Verified course plan date: 2026-10-21

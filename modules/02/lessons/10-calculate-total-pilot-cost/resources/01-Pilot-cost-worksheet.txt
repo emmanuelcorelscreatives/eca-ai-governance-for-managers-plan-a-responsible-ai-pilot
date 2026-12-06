@@ -1,0 +1,28 @@
+AI Governance for Managers: Plan a Responsible AI Pilot — Lesson 10: Calculate Total Pilot Cost
+Resource: Pilot cost worksheet
+Purpose: Reusable 30-day cost calculator with a worked example and estimate-owner checks.
+
+Make columns A:J: Cost line | Timing | Quantity | Unit | Rate | Cycles | Cost | Estimate owner | Basis | Budget type. Enter each cost on its own row. Cost = Quantity × Rate × Cycles. Use a quantity and rate with matching units. Use 1 cycle for one-time work; for a monthly line, use the number of months being estimated. Budget type is either New spend or Staff time.
+
+WORKED EXAMPLE — hypothetical 30-day support-drafting pilot, 240 drafts:
+2 | Integration setup | One-time | 12 | hours | $75.00 | 1 | $900.00 | Engineering lead | Staffing estimate | Staff time
+3 | Training preparation | One-time | 4 | hours | $65.00 | 1 | $260.00 | Team lead | Staffing estimate | Staff time
+4 | Training attendance | One-time | 7.5 | person-hours | $55.00 | 1 | $412.50 | Team lead | 5 people × 1.5 hours | Staff time
+5 | Vendor setup | One-time | 1 | charge | $150.00 | 1 | $150.00 | Procurement | Charge to confirm | New spend
+6 | Licenses | Monthly | 4 | seats | $30.00 | 1 | $120.00 | Procurement | Price and terms to confirm | New spend
+7 | Billable usage | Monthly | 1200 | runs | $0.08 | 1 | $96.00 | Technology lead | 240 drafts × assumed 5 runs | New spend
+8 | Storage | Monthly | 1 | month | $40.00 | 1 | $40.00 | Operations lead | Monthly estimate | New spend
+9 | Output review | Monthly | 16 | hours | $60.00 | 1 | $960.00 | Support lead | 240 drafts × 4 minutes ÷ 60 | Staff time
+10 | Extra corrections | Monthly | 8 | hours | $60.00 | 1 | $480.00 | Support lead | 240 drafts × assumed 25% × 8 additional minutes ÷ 60 | Staff time
+11 | Technical support | Monthly | 6 | hours | $70.00 | 1 | $420.00 | Technology lead | Staffing estimate | Staff time
+12 | Evaluation preparation and scoring | One-time | 8 | hours | $75.00 | 1 | $600.00 | Evaluation lead | Staffing estimate | Staff time
+13 | Evidence checking | Monthly | 10 | hours | $65.00 | 1 | $650.00 | Analyst | Staffing estimate | Staff time
+14 | Specialist consultation | One-time | 3 | hours | $100.00 | 1 | $300.00 | Specialist lead | Staffing estimate | Staff time
+
+In G2 enter =C2*E2*F2 and fill through G14. Total pilot cost, G15: =SUM(G2:G14) → $5,388.50. New spend, G16: =SUMIF(J2:J14,"New spend",G2:G14) → $406.00. Staff time, G17: =SUMIF(J2:J14,"Staff time",G2:G14) → $4,982.50. Reconcile G16+G17=G15. Staff time is part of total pilot cost even when the hours are already funded; it is not automatically a new cash request.
+
+SENSITIVITY: At a 40% correction share, correction hours = 240 × 0.40 × 8 ÷ 60 = 12.8. Correction cost = 12.8 × $60 = $768. Revised total with other lines unchanged = $5,388.50 − $480 + $768 = $5,676.50. Keep the original estimate alongside this case.
+
+FOR YOUR PILOT: Replace every example quantity and rate. Ask each estimate owner to provide the amount, its unit, its period, and its basis: quote, staffing estimate, or explicit assumption. Check for charges already included in another price; record review and additional correction separately; include support and work to verify results. Confirm staff availability. Recheck the totals whenever an input changes.
+
+Verified course plan date: 2026-10-21

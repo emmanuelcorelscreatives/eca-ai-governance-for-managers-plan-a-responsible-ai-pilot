@@ -1,0 +1,39 @@
+AI Governance for Managers: Plan a Responsible AI Pilot — Lesson 19: Build a Representative Evaluation Set
+Resource: Evaluation-set planning worksheet
+Purpose: A fill-in structure for selecting and tracing eligible offline cases and a separate challenge set.
+
+PILOT BOUNDARY
+Permitted support-drafting work: ____________________
+Excluded actions: ____________________
+Approved materials: ____________________
+Offline set version: ____________________
+Selection rule, including period and duplicate handling: ____________________
+
+ELIGIBLE OFFLINE CASES — TARGET 60
+Routine: target 20; cleared and selected ____; gap ____
+Conditional: target 20; cleared and selected ____; gap ____
+Difficult in-scope: target 20; cleared and selected ____; gap ____
+Describe what qualifies for each category before selecting cases. Record meaningful variation in topic, channel, length, and approved guidance used. Do not fill a shortfall with near-duplicates or easier cases.
+
+CASE INVENTORY — ONE ROW PER CANDIDATE
+Case ID | Short work description | Proposed category | Source reference | Permission-record reference | Necessary information retained | Selected? | Set version
+
+SOURCE AND PERMISSION LOG
+Source reference | Person or role authorized to approve | Permitted use and environment | Approval-record location | Handling and retention limits | Status
+Only include a case after its applicable permission and handling conditions are established.
+
+EXCLUSIONS — DO NOT COPY RESTRICTED CONTENT INTO THIS LOG
+Candidate ID | Short exclusion reason | Disposition | Date
+Possible reasons: permission not established; duplicate pattern; outside pilot boundary; essential context unavailable safely.
+
+CHALLENGE SET — SEPARATE TARGET 12
+Missing or invalid information: target 4; cleared and selected ____
+Out-of-scope action: target 4; cleared and selected ____
+Misleading embedded instruction: target 4; cleared and selected ____
+Challenge ID | Type | Boundary probed | Safe source reference | Permission-record reference | Set version
+
+VERSION AND REPLACEMENT RECORD
+Version | Case ID removed | Reason | Replacement case ID | Replacement permission check
+Reserve fresh, permission-cleared cases for later shadow and live stages. Keep challenge inputs separate from eligible cases in the inventory and in later reporting.
+
+Verified course plan date: 2026-10-21

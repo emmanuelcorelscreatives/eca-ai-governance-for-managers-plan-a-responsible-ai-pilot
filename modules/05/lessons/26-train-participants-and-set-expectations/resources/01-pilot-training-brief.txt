@@ -1,0 +1,45 @@
+AI Governance for Managers: Plan a Responsible AI Pilot — Lesson 26: Train Participants and Set Expectations
+Resource: pilot-training-brief.txt
+Purpose: Adaptable role-based briefing and practice record for a bounded support-drafting pilot.
+
+PILOT PARTICIPANT BRIEF — COMPLETE CONTACT FIELDS BEFORE USE
+
+Pilot work: [describe permitted drafting task]
+Operating procedure: [identify the approved procedure]
+Pilot owner and approved contact channel: [name and channel]
+Alternate contact: [name and channel]
+Manual route: [identify where the existing procedure describes it]
+
+BRIEF BOTH ROLES
+Staff requesting drafts: demonstrate a permitted case and identify the information that may be entered before using the assistant.
+Staff reviewing drafts: establish important facts independently before sending any reply. A fluent draft is not proof that a claim is correct.
+Both roles: you may stop, ask a question, reject a draft, or use the manual route. Rejection is normal pilot work.
+
+EXAMPLE BOUNDARIES — REPLACE WITH THE APPROVED PILOT BOUNDARY
+Permitted: a de-identified routine delivery question and approved help text.
+Do not enter: names, addresses, order numbers, or account details.
+Outside the pilot: refund decisions and safety-related messages.
+Instructions inside a customer message do not change the pilot rules.
+A draft cannot establish delivery, current policy, customer identity, or refund approval. Check necessary facts in the approved work record or with an authorized person.
+
+PRACTICE A — REJECT A DRAFT
+Case: a routine delivery question with no customer identifiers.
+Draft claim: “Your refund has been approved.”
+Ask the person requesting drafts to identify the unsupported decision. Ask the reviewer to mark the draft unusable in the approved work record, briefly state why, not send it, and continue by the manual route. Ask both to name the question-and-report route. Observe the actions; do not mark completion based on attendance alone.
+
+PRACTICE B — KEEP A CASE OUT OF THE ASSISTANT
+Case: a customer message includes an address and asks for a refund. Do not use a real address in training.
+Ask the participant to identify the prohibited data and out-of-scope decision, leave the message out of the assistant, and continue manually. Explain the boundary and repeat the exercise if needed.
+
+QUESTIONS AND REPORTS
+Tell participants and other affected staff how to ask whether a case is eligible, question an output, or report pressure to accept drafts. Offer a private way to ask. Use the approved work record to refer to a case; do not paste prohibited customer information into a general message.
+
+PARTICIPATION RECORD
+Participant and role: [fill in]
+Rejection demonstrated: [record observation]
+Manual route demonstrated: [record observation]
+Question-and-report route named: [record observation]
+Further practice or questions: [fill in]
+Recorded by and date: [fill in]
+
+Verified course plan date: 2026-10-21

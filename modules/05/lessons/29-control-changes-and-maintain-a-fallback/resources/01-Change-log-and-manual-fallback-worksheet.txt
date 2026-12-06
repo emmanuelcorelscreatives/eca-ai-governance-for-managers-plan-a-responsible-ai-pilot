@@ -1,0 +1,21 @@
+AI Governance for Managers: Plan a Responsible AI Pilot — Lesson 29: Control Changes and Maintain a Fallback
+Resource: Change log and manual fallback worksheet
+Purpose: Copyable fields and practice prompts for controlling pilot changes and checking that the manual route can be staffed.
+
+CHANGE LOG
+One row per proposed, approved, rejected, or discovered change.
+ID | Logged on | Owner | Component | Before/after, including version identifiers | Impact on earlier evidence | Minor or material, with reason | Required review, retest reference, authorized decision | Effective on
+
+Record changes to prompts, model or tool configuration, permissions, approved sources, eligible work, reviewer instructions, handoffs, and measurement rules. A change is material when it could alter inputs, outputs, access, human review, risk, or whether previous evaluation results still apply. If its effect is uncertain, hold it for review. Keep the effective date empty until required testing and approval are recorded. Compare the deployed configuration with the approved record before using a changed version; log unexplained differences.
+
+MANUAL FALLBACK PRACTICE
+Action | Named role or person | Proof to look for | Observation from practice | Date and time
+Stop new assisted drafts | Assisted-route owner | Routing control used; no new assisted drafts appear | [complete during practice] | [complete during practice]
+Handle drafts awaiting review | Queue owner and qualified reviewer | Each open item assigned for a manual decision | [complete during practice] | [complete during practice]
+Continue from manual queue | Qualified support staff | Sample ticket completed using normal sources and approval | [complete during practice] | [complete during practice]
+Maintain work records | Queue owner | Ticket history, reason for route switch, and manual effort recorded | [complete during practice] | [complete during practice]
+Check available capacity | Staffing owner | Expected manual volume compared with qualified people actually available | [complete during practice] | [complete during practice]
+
+Rehearsal: Use a harmless sample ticket in a test setting. Confirm the assisted route is stopped, hand the ticket to an available qualified colleague, complete the manual steps, and record what actually occurred, including handoff time and any access or instruction gaps. Fix gaps and repeat the practice before relying on the fallback.
+
+Verified course plan date: 2026-10-21

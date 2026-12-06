@@ -1,0 +1,25 @@
+AI Governance for Managers: Plan a Responsible AI Pilot — Lesson 31: Plan the 30-Day Stages
+Resource: 30-day pilot stage worksheet
+Purpose: Editable example of the calendar and gate records demonstrated in the lesson.
+
+Create two sheets named Calendar and Gates. All dates are planning targets, not automatic permissions. Example names must be replaced with authorized people before approval.
+
+CALENDAR
+Stage | Target days | Permitted users | Permitted data
+Readiness and baseline | 1–5 | Priya Shah; process team | Approved case records for baseline; no generated customer replies
+Offline evaluation | 6–12 | Evaluation team; independent scorer | Permission-cleared historical cases; no customer-facing drafts
+Shadow use | 13–19 | Authorized pilot staff | Approved fields from new incoming cases; drafts internal only
+Limited live use | 20–27 | Maya Chen; Jordan Lee; reviewer Samira Patel | Approved case fields; reviewer-approved responses only
+Reconciliation and decision | 28–30 | Authorized decision team; sponsor Asha Malik | Approved records and summarized results
+
+GATES
+Stage | Entry evidence | Exit evidence | Gate owner | Manual route | Minimum cases
+Readiness and baseline | Approved boundary, roles, record permissions | Baseline, access list, training, manual-route check, approved evaluation plan and thresholds, gate record | Priya Shah | Normal support process | —
+Offline evaluation | Readiness gate record | Scoring record, control-test results, threshold comparison, shadow authorization | Priya Shah | Normal support process | Per approved evaluation plan
+Shadow use | Offline gate record | New-case log, review findings, control concerns, threshold check, live authorization | Priya Shah | Agents answer through normal process | At least 20 new shadow cases
+Limited live use | Shadow gate record | Reviewed-case log, approvals, quality and risk results, full-effort measures, exceptions | Priya Shah | Reject draft or use normal support process | At least 50 reviewed live cases
+Reconciliation and decision | Live gate record and reconciled evidence package | Recorded sponsor decision and instructions for access and work | Asha Malik | Normal support process outside authorized scope | —
+
+At each gate, record the evidence location, the decision owner's authorization, and any unmet condition. Do not reduce a case minimum to fit the target dates. If required evidence is missing, keep the shortfall visible and obtain an authorized decision before changing stages.
+
+Verified course plan date: 2026-10-21

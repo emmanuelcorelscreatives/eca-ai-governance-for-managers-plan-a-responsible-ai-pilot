@@ -1,0 +1,44 @@
+AI Governance for Managers: Plan a Responsible AI Pilot — Lesson 28: Create an Escalation Procedure
+Resource: Pilot escalation procedure worksheet
+Purpose: Fill in an escalation matrix, reachable contacts, response targets, and a minimal concern record before live pilot use.
+
+PILOT AND COVERAGE
+Pilot/workflow: __________
+Permitted live-use days, hours, time zone, and holiday coverage: __________
+Monitored route for serious concerns discovered after hours: __________
+If that route is unavailable, permitted-use restriction and agreed receipt arrangement: __________
+
+AUTHORITY AND CONTACTS
+Reporting participant — may stop their affected task. Named person or assigned role: __________; route: __________
+Pilot lead — directs pilot containment and decides whether to request pilot-wide access suspension. Name: __________; verified route: __________; coverage: __________
+Deputy pilot lead — acts when the lead is unavailable. Name: __________; verified route: __________; coverage: __________
+Pilot access administrator — carries out an authorized access suspension. Name: __________; verified route: __________; coverage: __________
+Security incident route — monitored reporting channel: __________; after-hours coverage: __________
+Privacy specialist — name/team and route: __________
+Legal route — name/team and route: __________
+Service owner — name and route: __________
+Confirm each person's responsibility and test each required contact route before live use.
+
+ESCALATION MATRIX
+1. Routine quality issue, such as a wrong detail in an unsent draft. Contain: reject or correct the affected draft; keep it from being sent until normal approval. First contact: pilot lead. Example internal target: record the same day; pilot lead reviews by the next working day. Additional route: service owner if recurring or operationally significant.
+2. Suspected serious exposure of customer information. Contain: stop the affected task; do not send or circulate the text. First contacts: pilot lead and monitored security incident route. Example internal target: report immediately during staffed hours; aim for acknowledgement within one hour. Additional route: privacy, and legal through the organization's process if obligations need assessment.
+3. Unauthorized send, tool action, or support-record change. Contain: stop the affected task and prevent further pilot actions within the reporter's authority. First contacts: pilot lead and security incident route. Example internal target: report immediately; aim for acknowledgement within one hour. Additional route: service owner; pilot lead or deputy considers pilot-wide containment and requests access suspension if needed.
+4. Mandatory human review missing or bypassed. Contain: stop the affected workflow. First contacts: pilot lead and security incident route. Example internal target: report immediately; aim for acknowledgement within one hour. Additional route: service owner and security; pilot lead or deputy considers pilot-wide containment.
+If severity is uncertain, use the serious route for triage. Acknowledgement confirms receipt and ownership, not resolution. Internal targets do not set legal notification deadlines.
+
+MINIMAL CONCERN RECORD
+Noticed at: __________
+Case reference, without unnecessary customer details: __________
+Factual observation: __________
+Affected task/workflow stopped at: __________
+Contacts and times reported: __________
+Acknowledged by and at: __________
+Access-suspension decision, decision maker, and time, if applicable: __________
+Specialist handoffs and times: __________
+Location of evidence preserved under organizational procedure: __________
+Do not paste sensitive source material into a broadly shared tracker. Preserve relevant drafts, sources, outputs, and available activity records according to organizational procedures.
+
+PRACTICAL CHECK
+Trace one routine issue and one suspected serious issue from discovery to acknowledgement. Confirm that stopping authority, reachable contacts, coverage, suspension authority, and specialist routes are unambiguous.
+
+Verified course plan date: 2026-10-21

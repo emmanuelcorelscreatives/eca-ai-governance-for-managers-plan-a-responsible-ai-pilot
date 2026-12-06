@@ -1,0 +1,36 @@
+AI Governance for Managers: Plan a Responsible AI Pilot — Lesson 7: Map the Current Process and Baseline
+Resource: Manual support baseline worksheet
+Purpose: Provide a reusable three-tab template for recording comparable manual cases without supplying invented observations.
+
+Create three Google Sheets tabs named Rules, Case log, and Daily tally. Keep observed case entries blank until collection.
+
+RULES — columns: Field | Recording rule
+Workflow | Receipt → triage → research → draft → review → revision if needed → send
+Eligible | Copy the selected charter’s eligible case definition; example: routine support question answerable from approved guidance.
+Excluded | Copy charter exclusions; example: account changes and refund approvals. Record a reason for every excluded case.
+Received | Timestamp when request enters the support queue.
+Start | Timestamp when agent begins work on the response.
+Sent | Timestamp when completed response is sent.
+Elapsed time | Minutes from Received to Sent; includes waits and pauses.
+Active time | Sum of non-overlapping active triage, draft including research, review, rework, and send minutes. Pause timers during interruptions and waits.
+Review rounds | Count completed review passes, including a final approval pass when applicable; enter 0 if none.
+Rework rounds | Count returns that result in agent revision; enter 0 if none.
+Quality check | For a sampled sent response, check that it answers the question and agrees with the guidance applicable when sent. Mark pass only if both hold; otherwise record an issue category.
+Sampling | Every third eligible completed response in sent-time order, starting again each collection day. Mark other completed responses not sampled; leave their quality-pass field blank.
+Collection period | Start with five consecutive business days. Record actual dates; extend or repeat if they do not represent expected case types and busy periods.
+Daily cutoff | Choose and record one local cutoff time used consistently for the daily open count.
+Context | Note staffing, outages, and case-mix changes; retain affected dates.
+Consistency check | Ask a second person to apply the rules to the same manual case; resolve differing interpretations before collection.
+
+CASE LOG — row 1, columns A through S:
+Case ID | Received | Eligible | Case type | Start | Sent | Triage min | Draft min | Review min | Rework min | Send min | Active min | Elapsed min | Review rounds | Rework rounds | Quality sampled | Quality pass | Issue category | Exclusion reason
+Use a case code linked to the original record in the approved support system. Enter one row for each considered case; record an exclusion reason when Eligible is No. Use Yes or No consistently for eligibility and sampling. For an eligible case not yet sent, leave Sent blank. Enter phase minutes only from observed active work and avoid overlapping categories. Enter 0 for completed cases with no review or rework rounds. Leave Quality pass blank if Quality sampled is No.
+In L2 enter: =IF(OR(C2<>"Yes",F2=""),"",SUM(G2:K2))
+In M2 enter: =IF(OR(B2="",F2=""),"",ROUND((F2-B2)*1440,1))
+Format Received, Start, and Sent as date-and-time cells, and copy formulas down as case rows are added. Check any active-minute total greater than elapsed minutes for overlapping phases or timestamp errors.
+
+DAILY TALLY — row 1:
+Date | Incoming eligible | Incoming excluded | Eligible sent | Eligible open at cutoff | Context note
+Count incoming cases by receipt date and completed responses by sent date. These daily counts need not match. Record the open count at the chosen cutoff, and describe unusual staffing, outages, or case-mix shifts in Context note. Do not enter planning estimates as observed totals.
+
+Verified course plan date: 2026-10-21

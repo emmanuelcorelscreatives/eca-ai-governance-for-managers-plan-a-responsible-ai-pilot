@@ -1,0 +1,58 @@
+AI Governance for Managers: Plan a Responsible AI Pilot — Lesson 25: Define the Operating Procedure
+Resource: support-draft-operating-procedure.txt
+Purpose: Editable example operating sequence for a bounded support-drafting pilot.
+
+Support-drafting pilot: operating procedure
+Example workflow: general return-instructions questions
+
+1. Check eligibility — owner: case owner (support agent).
+Use this path only for a general return-instructions question answerable from an approved help article.
+For account lookup, order-specific decisions, or other excluded work: use the normal manual process.
+
+2. Prepare permitted input — owner: case owner.
+Use only the general question and a relevant approved help article.
+Remove names, email addresses, order numbers, account details, and copied threads.
+Note the article identifier and version or last-approved date.
+If restricted details are necessary, use the normal manual process.
+
+3. Create a draft — owner: case owner.
+Approved drafting tool and workspace: [pilot owner enters exact names].
+Approved knowledge base: [pilot owner enters exact name].
+Give the tool only the permitted input and approved article; request a proposed answer.
+Do not enable automatic sending or substitute another tool or source.
+
+4. Check the draft against the source — owner: case owner.
+Compare every material claim, step, condition, and exception with the approved article.
+Remove unsupported promises and order-specific decisions.
+A generated draft is not approval.
+
+5. Correct or reject — owner: case owner.
+Correct from the approved source and recheck the whole answer, or reject the draft.
+If the source, tool, or a verifiable answer is unavailable, use the normal manual process.
+Record whether the draft was used, corrected, or rejected.
+
+6. Obtain approval — owner: authorized reviewer [enter name or assigned shift role].
+Case owner hands off proposed final text and approved source reference.
+Reviewer independently approves, returns for changes, or rejects the text.
+Substantive changes after approval require approval of the changed text.
+
+7. Send only approved text — owner: authorized sender [enter name or assigned shift role].
+Check that the text to send matches the recorded approved version.
+If it does not match, return it to the reviewer; do not send.
+Send through the approved case system and record the final text and send time.
+
+8. Keep the case record — location: [pilot owner enters approved system].
+Case owner records case reference, eligibility, source identifier and version, permitted input, draft, revisions, and use/correction/rejection decision.
+Reviewer records decision and version reviewed. Sender records final text and send time.
+Follow the approved system's access and retention rules.
+
+9. Manual route — owner: case owner.
+For ineligible work, an unavailable source or tool, or an unverifiable draft: stop using the drafting tool for this case.
+Follow the normal support workflow and its authorization rules.
+Record the reason for the manual route in the approved case record.
+
+Before use: fill in approved tool, workspace, knowledge base, record system, reviewer, and sender.
+Quick check: eligible? permitted input? approved source and tool? claims checked? corrected or rejected? approved version? authorized sender? record complete?
+No customer-facing response before authorized approval.
+
+Verified course plan date: 2026-10-21

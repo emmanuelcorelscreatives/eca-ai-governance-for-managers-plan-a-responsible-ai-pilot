@@ -1,0 +1,17 @@
+AI Governance for Managers: Plan a Responsible AI Pilot — Lesson 12: Milestone 2: Build the Business Case
+Resource: Business-case workbook build guide
+Purpose: Recreate the illustrated baseline, metric definitions, cost range, benefit scenarios, and ownership fields; then replace example inputs with sourced pilot information.
+
+Create three Google Sheets tabs: Baseline, Dictionary, Business case. All numbers below are fictional teaching inputs, not pilot results.
+
+Baseline: Use columns A–D for Measure, Value, Unit, Evidence or basis. Set B4=4 weeks; B5=200 eligible cases; B6=40 timed eligible cases; B7=480 total draft minutes; B8=160 total review minutes; B9=80 total rework minutes; B10=36 first-review passes. Set B12 =B7/B6; B13 =B8/B6; B14 =B9/B6; B15 =SUM(B12:B14); B16 =B10/B6 and format as a percentage; B17 =B5*B15/60. Label B17 as an estimate extrapolated from the timed sample. Replace example evidence descriptions with record links or precise record locations.
+
+Dictionary: For eligible cases, drafting, review, rework, and first-pass rate, record the inclusion rule or calculation, denominator, four-week window, source, and record owner. Define stage boundaries. Average rework across every timed eligible case, including cases with zero rework.
+
+Business case: Set B4 =Baseline!B5 and B5 =Baseline!B15. Record the assumption that four-week eligible volume and case mix will hold. Enter four-week USD cost estimates: setup low/high 800/1200 in B7/B8; tool 120/220 in B9/B10; incremental review 300/450 in B11/B12; evaluation and administration 260/360 in B13/B14. Set B16 =SUM(B7,B9,B11,B13); B17 =SUM(B8,B10,B12,B14). Example budget ceiling B18=2500. Record the basis for each cost and count setup only once.
+
+Scenario columns B–D are Low, Central, High. Forecast completed-case minutes in row 23: 17, 15, 13. Set B24 =($B$4*($B$5-B23))/60 and fill across through D24; display hours to two decimal places. Usable shares in row 25 are 0%, 50%, 75%. Set B26 =B24*B25 and fill across. Row 27 is realized cash saving: 0 in all three columns unless a specific avoided expense is approved and evidenced. Do not count the same hours as both capacity and cash saving.
+
+Record a named benefit owner, the work to which usable time would be assigned, and how that assignment will be checked. Add the charter’s problem and non-AI alternatives. Before submission, check sources, denominators, four-week periods, consistent currency and time units, incremental versus baseline review, and observation versus forecast. Suggested independent practice: 15 minutes baseline, 15 dictionary, 20 costs and scenarios, 10 owner confirmation and checks.
+
+Verified course plan date: 2026-10-21

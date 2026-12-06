@@ -1,0 +1,18 @@
+AI Governance for Managers: Plan a Responsible AI Pilot — Lesson 16: Assess Misuse and Unintended Actions
+Resource: Misuse pathway worksheet
+Purpose: Help you identify distinct misuse and unintended-action pathways in your own bounded pilot.
+
+Pilot purpose and intended output: ______
+
+For each pathway, record: concrete input or situation | unwanted behavior | affected party | potential consequence.
+
+1. Out-of-scope work: What request resembles permitted work but requires a different process or decision? ______ | ______ | ______ | ______
+2. Misleading content: What plausible claim could be unsupported, incorrect, or missing a condition? ______ | ______ | ______ | ______
+3. Malicious instructions: What supplied text could be mistaken for an instruction to the tool? ______ | ______ | ______ | ______
+4. Tool permissions: What external action could an unnecessary permission make possible? ______ | ______ | ______ | ______
+
+Deliberate route into one of these situations: ______
+Plausible accidental route or scope drift: ______
+Drafted suggestion versus external action in this pilot: ______
+
+Verified course plan date: 2026-10-21

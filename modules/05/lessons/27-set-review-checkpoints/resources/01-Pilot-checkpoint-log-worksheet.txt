@@ -1,0 +1,17 @@
+AI Governance for Managers: Plan a Responsible AI Pilot — Lesson 27: Set Review Checkpoints
+Resource: Pilot checkpoint log worksheet
+Purpose: Record the evidence, accountable people, and explicit decision at each of four pilot gates.
+
+Create one row per checkpoint with these fields: Checkpoint; Decision requested; Evidence links and versions; Evidence owners; Decision maker; Outcome and authorized limits; Decision date; Decision record and open actions.
+
+Readiness — Request: begin offline testing only. Evidence: approved pilot boundary and operating procedure; cleared test cases and evaluation plan; privacy and access confirmations; assigned reviewer time; spending estimate and available budget. Owners: pilot, evaluation, privacy, and support-review leads. Decision maker: named sponsor.
+
+Evaluation — Request: begin bounded shadow use only. Evidence: offline comparison with the manual baseline; quality by relevant case type; rejection and rework; planned control-test results; cost and staff effort to date; reviewer capacity for shadow work. Owners: evaluation lead, support-review lead, relevant control owner, and pilot owner. Decision maker: named sponsor.
+
+Limited-use — Request: begin a specifically bounded live activity. Evidence: shadow-work case scope; reviewer acceptance, rejection, corrections, and end-to-end effort; available live-review capacity; boundary and access confirmation; actual spend, remaining budget, and expected limited-use cost. Owners: pilot owner, support-review lead, evaluation lead, and relevant control owner. Decision maker: named sponsor.
+
+Final decision — Request: decide what the completed pilot evidence supports. Evidence: results against agreed measures and quality requirements; review and rework records; actual cost and staff effort; benefit-owner assessment; unresolved control conditions. Owners: pilot owner, evaluation lead, support-review lead, benefit owner, and relevant control owners. Decision maker: named sponsor.
+
+Before each gate, the pilot owner checks that required evidence is available, identifiable by version, and accessible to the decision maker. After each gate, record an explicit outcome and any authorized scope or limits. Missing evidence, an unheld meeting, or a blank outcome does not authorize progression.
+
+Verified course plan date: 2026-10-21

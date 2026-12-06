@@ -1,0 +1,44 @@
+AI Governance for Managers: Plan a Responsible AI Pilot — Lesson 9: Define Targets Before Seeing Results
+Resource: Predeclared pilot targets worksheet
+Purpose: Record denominator, reporting window, threshold, owner, and evidence-readiness rules before pilot results are available.
+
+Complete before viewing pilot results.
+
+Case rules
+Pilot boundary reference: __________
+Eligible completed case: A case within __________ that reaches __________ during the reporting window. State whether approved, rejected, corrected, and manual-fallback cases count: __________.
+Out-of-scope cases: Identify and record as __________; do not place in the eligible-case denominator.
+Handling-time start: __________
+Handling-time finish: __________
+Pending at cutoff: Record separately as __________.
+Baseline completion window, including dates, cutoff time, and time zone: __________
+Pilot completion window, including dates, cutoff time, and time zone: __________
+
+For EACH chosen measure, fill in a separate row:
+Measure and category: __________
+Population / denominator: __________
+Numerator or calculation, including how missing records are reported: __________
+Reporting window: __________
+Baseline reference, if used: __________
+Predeclared threshold and what missing it means: __________
+Measure owner: __________
+
+Decision-readiness rule
+Minimum eligible completed observations, with a workflow-specific reason: __________
+Required fields and acceptable completeness: __________
+Pending-case count reported by: __________
+Missing-record count reported by: __________
+If the readiness rule is unmet, report the target check as: Inconclusive.
+Person authorized to decide what happens after reviewing the evidence: __________
+Agreed pre-result version and approval date: __________
+
+Illustrative support-drafting entries; replace with justified values for your workflow:
+Time outcome — denominator: eligible cases completed May 1–14, 2027, with required duration records; calculation: median time from queue acceptance to final human disposition, including review, correction, and fallback; hypothetical baseline median: 50 minutes; threshold: pilot median at most 40 minutes, a reduction of at least 20%; owner: operations lead.
+Quality requirement — denominator: all eligible cases completed May 1–14, 2027; numerator: cases meeting the already agreed quality requirement; hypothetical baseline: 90%; threshold: at least 90%, with required quality records complete; owner: quality lead.
+Adoption indicator — denominator: all eligible cases completed May 1–14, 2027; numerator: cases on which a reviewer opened an AI draft; below 60% triggers investigation, not forced use; owner: pilot owner.
+Risk limit — denominator for coverage: all replies sent from the pilot workflow May 1–14, 2027; count replies lacking recorded human review; limit: zero; owner: risk owner.
+Evidence readiness — at least 30 eligible completed cases and complete required duration and quality records in this illustration; pending cases and missing records reported separately. Justify a different minimum for the actual workflow. If readiness is unmet, do not classify a favorable-looking number as a pass.
+
+Interpretation agreed in advance: With sufficient records, meeting time and quality thresholds and the zero-unreviewed-reply limit makes the result eligible for a continuation decision by the authorized person. Missing an outcome or quality threshold calls for reconsideration. Insufficient observations or required records produce an inconclusive target check. Preserve the original agreed version if a later change is proposed.
+
+Verified course plan date: 2026-10-21

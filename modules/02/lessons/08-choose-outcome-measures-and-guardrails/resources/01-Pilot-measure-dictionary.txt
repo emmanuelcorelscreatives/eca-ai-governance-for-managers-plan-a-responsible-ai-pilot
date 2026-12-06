@@ -1,0 +1,16 @@
+AI Governance for Managers: Plan a Responsible AI Pilot — Lesson 8: Choose Outcome Measures and Guardrails
+Resource: Pilot measure dictionary
+Purpose: Give managers a reusable place to classify proposed measures and assign an accountable owner and plausible evidence source.
+
+Create one row per proposed measure with these columns: Category | Measure | Plain-language meaning | Owner | Likely source | Why it matters.
+
+Illustrative support-drafting entries:
+Business outcome | End-to-end handling effort | Total staff minutes from intake through approved response, including drafting, review, corrections and rework | Support operations manager | Task time log and case record | Detect change in staff effort
+Quality requirement | Draft answer quality | Draft matches case facts and approved guidance at review, before corrections | Support quality lead | Reviewer assessment record | Protect answer quality
+Adoption indicator | Eligible-case tool use | Tool used on an in-scope case | Pilot coordinator | Case use record | Interpret pilot exposure
+Risk limit | Prohibited-data submission | Prohibited case information entered into the drafting tool | Privacy lead | Block-event metadata and incident reports | Detect unsafe input
+Risk limit | Send without approval | Draft sent before authorized reviewer approval | Support operations manager | Approval record and send audit record | Protect review boundary
+
+For each row, ask: What decision does this measure inform? Can its owner explain and maintain it? Can the proposed source actually provide the needed information? Record unresolved source questions rather than removing the measure.
+
+Verified course plan date: 2026-10-21

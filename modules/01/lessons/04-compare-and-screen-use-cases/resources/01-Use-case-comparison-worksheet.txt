@@ -1,0 +1,28 @@
+AI Governance for Managers: Plan a Responsible AI Pilot — Lesson 4: Compare and Screen Use Cases
+Resource: Use-case comparison worksheet
+Purpose: Copy the two tab-separated tables into separate spreadsheet sheets, replace the illustrative judgments with reasons from your own workflow, and record a provisional choice.
+
+Sheet: Scorecard
+Workflow	Value	Feasibility	Data readiness	Reversibility	Potential harm
+Support-answer drafting	High if frequent	Medium: review effort	Check customer-data use	High before send	High if wrong
+Internal meeting-summary drafting	Medium	Medium: source checks	Check meeting access	Medium	Medium to high
+Document classification	Medium	Medium: labeled examples	Check document access	Medium: can refile	Medium if misrouted
+
+Sheet: Options
+Workflow	AI assistance	Process improvement	Conventional automation	First comparison
+Support-answer drafting	Draft suggested reply	Improve approved reply templates	Retrieve approved articles by rule	Compare templates first
+Internal meeting-summary drafting	Draft summary	Standard agenda and action log	Send action-log reminders	Compare action log first
+Document classification	Suggest document category	Simplify category list	Route by form field or keyword	Compare rules first
+
+Decision prompts:
+Provisional workflow and approach:
+Why its potential value and feasibility justify investigating it:
+Information-use question to resolve:
+Plausible harm and reversibility concern:
+Simpler approach to compare first:
+Why the other workflows are not preferred as the starting point:
+What finding would change the recommendation:
+
+The filled rows are illustrative judgments, not measured results. Mark unknowns rather than treating them as permission or proof of benefit.
+
+Verified course plan date: 2026-10-21

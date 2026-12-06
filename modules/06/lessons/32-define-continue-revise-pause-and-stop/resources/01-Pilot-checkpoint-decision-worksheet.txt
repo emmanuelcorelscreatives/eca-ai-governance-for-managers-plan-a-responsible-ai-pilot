@@ -1,0 +1,47 @@
+AI Governance for Managers: Plan a Responsible AI Pilot — Lesson 32: Define Continue, Revise, Pause and Stop
+Resource: Pilot checkpoint decision worksheet
+Purpose: Record predeclared limits, apply a decision rule at each checkpoint, and document authorization without changing targets after results arrive.
+
+PILOT CHECKPOINT DECISION WORKSHEET
+
+Copy approved figures and names into these fields before evaluating results.
+Pilot and approved scope: ______
+Checkpoint dates and stages: ______
+Stage minimum evidence requirements: ______
+Quality threshold, denominator and measurement window: ______
+Value threshold, calculation and measurement window: ______
+Mandatory review requirement: ______
+Reviewer capacity limit: ______
+Total spending ceiling: ______
+Risk guardrails and residual-risk owner: ______
+Stage decision maker: ______
+Approved location for underlying evidence: ______
+
+DECISION RULES
+Continue — Trigger: The checkpoint's minimum evidence is complete; applicable quality and value conditions, mandatory review, reviewer capacity, spending and risk conditions are met. Action: Proceed only to the approved stage and within the approved scope. Authority: Named stage decision maker; risk owner accepts remaining risk. Evidence: Scorecard, review log, cost record and recorded risk decision.
+Revise — Trigger: A fixable gap that does not require immediate pause. Action: Assign a fix owner, permitted change, cases and controls to retest, deadline and cost limit; do not advance stages until the retest passes. Preserve the original result and original target. Authority: Named decision maker approves the bounded revision.
+Pause — Trigger: A credible serious incident or an unavailable mandatory control, including missing required review. Action: Pause affected use promptly, use the existing manual process, record the concern and notify the named owners. Restart only after the control is checked and the risk and decision owners explicitly authorize it.
+Stop — Trigger: Sufficient evidence shows a required condition has failed after an allowed revision; the approved ceiling is exceeded; or risk cannot be accepted or controlled within scope. Action: Do not continue pilot use. Authority: Named decision maker, with the risk owner for risk decisions. Record the failed condition and evidence.
+Inconclusive — Trigger: A stage minimum is unmet or evidence needed for a decision is missing. Action: Identify missing evidence and permitted interim work. The decision maker either authorizes an extension with a deadline, spending limit and evidence requirement, or stops. Do not call incomplete evidence a pass.
+
+CHECKPOINT RECORD — copy for each checkpoint
+Checkpoint date and stage: ______
+Evidence window: ______
+Eligible and independently scored cases: ______
+Quality passes / scored cases: ______ / ______
+Usable capacity after review and rework, with measurement period: ______
+Reviewer hours, with measurement period: ______
+Total spending to date: ______
+Mandatory reviews completed / drafts sent: ______ / ______
+Incidents and control concerns: ______
+Missing evidence or thinly represented case types: ______
+Applicable threshold or stage minimum for each measure: ______
+Decision and permitted scope while it applies: ______
+Reason and links to underlying records: ______
+Fix or extension owner, deadline, cost limit and retest requirement, if applicable: ______
+Risk-owner decision: ______
+Decision maker, approval and date: ______
+
+Illustrative numbers used in the lesson, not observed results: final minimum 40 independently scored eligible cases; at least 36 quality passes; at least 3 hours of usable capacity per week after review and rework; at most $2,000 total spending; at most 4 reviewer hours per week; human review before every draft is sent. The example permits one revision of up to 5 working days and $200 of additional spending within the total ceiling. Replace these numbers with the pilot's approved limits.
+
+Verified course plan date: 2026-10-21

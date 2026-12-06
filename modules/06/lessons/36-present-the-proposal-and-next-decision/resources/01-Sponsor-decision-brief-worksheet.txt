@@ -1,0 +1,65 @@
+AI Governance for Managers: Plan a Responsible AI Pilot — Lesson 36: Present the Proposal and Next Decision
+Resource: Sponsor decision brief worksheet
+Purpose: Prepare a short authorization request that agrees with the complete 30-day proposal and makes the day-30 decision explicit.
+
+Complete each field using the corresponding part of your proposal. If the brief and proposal disagree, resolve the difference before submission.
+
+1. Business problem
+Workflow and people affected: ____________________
+Specific friction: ____________________
+What the pilot is intended to learn: ____________________
+Proposal reference: ____________________
+
+2. Authorization requested
+Eligible cases and permitted drafting task: ____________________
+Excluded cases and actions: ____________________
+Pilot start and end dates, no more than the proposed authorized period: ____________________
+Permitted stages and approval required at each gate: ____________________
+Person who decides whether an output is used or sent: ____________________
+Manual route for excluded cases: ____________________
+Proposal reference: ____________________
+
+3. Resources and authority
+Proposed total spending ceiling and period: ____________________
+Costs included, including staff review and evaluation: ____________________
+Pilot owner: ____________________
+Workflow owner: ____________________
+Sponsor or other authorization holder: ____________________
+Action required before spending above the ceiling: ____________________
+Proposal reference: ____________________
+
+4. Principal risks and conditions for use
+Risk 1 / control / owner / evidence that the control works: ____________________
+Risk 2 / control / owner / evidence that the control works: ____________________
+Risk 3 / control / owner / evidence that the control works: ____________________
+Escalation route, pause authority, and manual fallback: ____________________
+Proposal reference: ____________________
+
+5. Checkpoints and next decision
+Readiness decision maker and required evidence: ____________________
+Offline and shadow decision makers and required evidence: ____________________
+Condition for any limited-live approval: ____________________
+Day-30 decision date and decision maker: ____________________
+Proposal reference: ____________________
+
+6. Day-30 decision record to complete after the pilot
+Eligible case count and case mix; baseline and assisted comparison: ____________________
+Quality, rejected drafts, rework, and end-to-end effort: ____________________
+Adoption, incidents, control failures, and actual costs: ____________________
+Theoretical time saved, usable capacity, and realized cash saving, stated separately: ____________________
+Remaining uncertainty and its decision impact: ____________________
+Underlying records and accountable owners: ____________________
+Decision recommended—new bounded authorization within scope, revise and retest, pause, stop, or seek a separately approved narrower test: ____________________
+Reason the evidence supports that recommendation: ____________________
+Any proposed extension or expansion requiring separate approval: ____________________
+
+7. Submission check
+[ ] The complete 30-day proposal is attached.
+[ ] The brief states exactly what the sponsor is asked to authorize.
+[ ] Scope, exclusions, ceiling, owners, controls, gates, and decision date agree across both documents.
+[ ] Every key day-30 measure has an owner and an underlying record in the proposal.
+[ ] The request does not treat pilot approval as broad-rollout approval.
+
+Suggested independent practice: 30 minutes to reconcile the proposal, 25 minutes to write the brief, 20 minutes to rehearse the spoken request, and 15 minutes to correct and submit both parts.
+
+Verified course plan date: 2026-10-21

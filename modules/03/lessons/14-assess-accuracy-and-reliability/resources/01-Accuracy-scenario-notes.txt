@@ -1,0 +1,24 @@
+AI Governance for Managers: Plan a Responsible AI Pilot — Lesson 14: Assess Accuracy and Reliability
+Resource: Accuracy scenario notes
+Purpose: Help describe a specific support-draft failure, its possible consequences, and the role of review without assuming the draft was sent.
+
+Practice case: An invented monthly-plan service. Current approved note: Refund requests for unused monthly-plan payments can be submitted within 14 calendar days of payment. Billing decides eligibility and timing. Send other requests to billing without promising an exception. Retired note: Refund requests for unused monthly-plan payments can be submitted within 30 calendar days of payment. Billing decides eligibility and timing.
+
+Worked example
+Customer question and facts: I paid 20 days ago and haven’t used the service. Can I request a refund?
+Possible draft: Yes. You’re within the 30-day window, so I can submit your refund request.
+Specific failure: The draft uses the retired 30-day window instead of the current 14-day window.
+If corrected before sending: The customer does not receive the wrong window; the agent spends time correcting the draft.
+If sent unchanged: The customer may expect a standard request to proceed. Staff may need to explain the correction, and billing may face a dispute.
+Review opportunity: An agent comparing the draft with the current approved note could catch the error. An agent relying on familiar older wording might miss it.
+
+Use for another scenario
+Customer question and relevant facts:
+Information the agent should use:
+One plausible wrong draft sentence:
+What specifically makes that sentence wrong:
+What a customer might believe or do if it is sent:
+What extra work staff might face and how the service might be affected:
+What an agent could catch before sending, and what the agent might miss:
+
+Verified course plan date: 2026-10-21

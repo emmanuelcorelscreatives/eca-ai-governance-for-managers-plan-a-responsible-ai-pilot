@@ -1,0 +1,16 @@
+AI Governance for Managers: Plan a Responsible AI Pilot — Lesson 17: Assign Owners and Meaningful Human Review
+Resource: Human-review assignment check
+Purpose: Help a manager confirm that each release-path responsibility belongs to a person who can carry it out.
+
+For your bounded pilot, fill in real names and confirm authority with each person.
+
+Sponsor: __________  Scope and resource decisions: __________
+Pilot owner: __________  Coordination and check-confirmation duties: __________
+Operational reviewer: __________  Cases and approved sources available: __________  Time allowed per review: __________  Where corrections, approvals, and rejections are recorded: __________  Manual route: __________
+Specialist control owner and control question: __________
+Person authorized to decide on documented remaining pilot risk: __________  Basis of their authority: __________
+Reviewer backup, if needed: __________
+
+Release check: Can an assistant draft be sent or published without an authorized person checking it? If yes, change the route before use. Can the reviewer reject the draft and complete the work manually? If no, give the reviewer that authority and a workable manual route.
+
+Verified course plan date: 2026-10-21

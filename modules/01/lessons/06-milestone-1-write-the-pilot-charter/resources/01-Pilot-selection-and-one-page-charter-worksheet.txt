@@ -1,0 +1,58 @@
+AI Governance for Managers: Plan a Responsible AI Pilot — Lesson 6: Milestone 1: Write the Pilot Charter
+Resource: Pilot selection and one-page charter worksheet
+Purpose: A reusable comparison grid and fill-in charter for independent practice.
+
+PILOT SELECTION
+Complete one row per candidate. Use explainable judgments, not unsupported numerical scores.
+
+Candidate 1: __________
+Potential value to investigate: __________
+Feasibility, including the human workflow: __________
+Data readiness and required permissions: __________
+What can be reversed or discarded: __________
+Potential harm if it goes wrong: __________
+Practical non-AI option: __________
+
+Candidate 2: __________
+Potential value to investigate: __________
+Feasibility, including the human workflow: __________
+Data readiness and required permissions: __________
+What can be reversed or discarded: __________
+Potential harm if it goes wrong: __________
+Practical non-AI option: __________
+
+Candidate 3: __________
+Potential value to investigate: __________
+Feasibility, including the human workflow: __________
+Data readiness and required permissions: __________
+What can be reversed or discarded: __________
+Potential harm if it goes wrong: __________
+Practical non-AI option: __________
+
+Selected candidate: __________
+Why select it instead of the other candidates? __________
+Why investigate it rather than rely only on the non-AI option? __________
+
+ONE-PAGE PILOT CHARTER
+Title: __________
+Problem: Name the present workflow, affected work, and specific friction without assuming an AI solution. __________
+Business hypothesis: State a measurable improvement to investigate and a quality condition that must also hold. Do not report predicted savings as proven results. __________
+Choice: Explain why AI is a reasonable option, name a practical non-AI option, and briefly explain why the other candidates were not selected. __________
+Proposed sponsor: __________
+Users: __________
+Other affected people or teams: __________
+Permitted work, inputs, tool conditions, and draft output: __________
+Excluded work, information, and actions: __________
+Human check and decision reserved for an authorized person: __________
+Proposed 30-day boundary, including participants and where work occurs: __________
+Evidence to investigate later: __________
+
+FINAL READ-THROUGH
+Can someone identify the exact work that is eligible?
+Can someone identify what the pilot may not do?
+Is the human decision visible?
+Are the alternatives and reasons for the choice visible?
+Are proposed benefits written as hypotheses rather than achieved results?
+Does the document fit legibly on one page?
+
+Verified course plan date: 2026-10-21

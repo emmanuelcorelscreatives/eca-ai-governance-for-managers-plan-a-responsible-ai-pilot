@@ -1,0 +1,17 @@
+AI Governance for Managers: Plan a Responsible AI Pilot — Lesson 2: What AI Governance Means for a Manager
+Resource: Five manager questions
+Purpose: Use the lesson’s questions to turn a broad governance claim into a proposed decision with an owner.
+
+For one proposed AI use, write a brief answer to each question:
+
+1. Purpose: Why consider assistance for this work? What work is meant to improve?
+2. Ownership: Who owns the proposed use? Who has authority to approve or decline it? Identify actual people before seeking a decision.
+3. Evidence: What would the decision maker need to see before approving or continuing?
+4. Oversight: Who checks an output before it affects someone? Can that person edit or reject it?
+5. Action: If someone raises a concern, who receives it, and what decision can that person make?
+
+Replace a statement such as “Governance is in place” with: “[Decision maker] must decide [specific proposed action] after [owner] presents [information needed].”
+
+Further reading: National Institute of Standards and Technology, AI Risk Management Framework 1.0, https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf
+
+Verified course plan date: 2026-10-21

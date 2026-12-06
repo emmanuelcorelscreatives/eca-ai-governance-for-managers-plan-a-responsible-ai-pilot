@@ -1,0 +1,50 @@
+AI Governance for Managers: Plan a Responsible AI Pilot — Lesson 30: Rehearse a Pilot Incident
+Resource: Incident tabletop rehearsal kit
+Purpose: Run and document a fictional support-drafting incident rehearsal without putting real customer information in the exercise record.
+
+INCIDENT CARD — EXERCISE ONLY
+A support agent requests a draft answer to a customer refund question. The draft confidently promises a refund outside the published policy. The agent notices before sending. No customer receives the answer in this exercise.
+Known: the request concerned a refund; the draft made an unsupported promise; the agent found it before sending.
+Unknown: why the draft failed; whether similar drafts exist; whether any affected reply was previously sent.
+
+FACILITATOR SEQUENCE
+1. Read the card. Ask the agent what they can stop immediately without waiting for permission. Record the answer and the manual route for the affected request.
+2. Ask the team lead and pilot owner whether a wider pause is needed. Name who can suspend access and how suspension would be confirmed. Keep affected work on the approved manual route.
+3. Before proposing a fix, ask what evidence must be preserved, where it belongs, and who may access it. Do not place real customer content in exercise notes.
+4. Ask the policy owner to identify the governing rule. Ask the pilot owner what similar work needs review. Route suspected data exposure to the organization’s privacy and security contacts.
+5. Ask what failed, what control would change, and which existing quality criteria and test cases would verify the correction. Include the incident case, neighboring cases, and a reviewer rejection test.
+6. Ask control owners what evidence they must verify. Ask the risk owner what remains unresolved. Name the sponsor or explicitly delegated person who can authorize restart. Leave fallback in place until that decision is recorded and communicated.
+
+OPERATING PROCEDURE — COMPLETE OR REVISE
+First doubtful draft: [who rejects it and how the affected task stops]
+Immediate notification: [named team lead and incident route]
+Affected request: [approved manual process]
+Wider pause: [pilot owner, scope, access administrator, confirmation method]
+Evidence: [approved location, access restriction, required items, retention route]
+Assessment: [policy, risk, and conditional privacy/security owners]
+Correction and verification: [control owner, evaluation owner, applicable criteria]
+Resumption: [restart authority, recorded conditions, communication, access action]
+
+ESCALATION MATRIX — COMPLETE FOR EACH CONCERN
+Concern | First contact | Backup | Local response expectation | Route if neither responds
+Doubtful draft | [ ] | [ ] | [ ] | [ ]
+Wider pause or access suspension | [ ] | [ ] | [ ] | [ ]
+Policy question | [ ] | [ ] | [ ] | [ ]
+Suspected data exposure | [privacy/security contacts] | [ ] | [ ] | [ ]
+Restart decision | [sponsor or explicit delegate] | [authorized backup] | [ ] | [ ]
+
+TABLETOP RECORD — COMPLETE FROM OBSERVATION
+Exercise date and participants: [ ]
+Incident card and facts revealed: [ ]
+Decision | Responsible person | Action demonstrated or only proposed | Evidence or observation
+[ ] | [ ] | [ ] | [ ]
+Evidence to preserve and approved location: [ ]
+Specialist assessments requested; response expectations: [ ]
+Corrective test cases, criteria, and results: [not run unless actually tested]
+Remaining risk and unanswered questions: [ ]
+Restart authority, decision, conditions, and communication: [not authorized unless actually decided]
+Open item | Owner | Due date | How completion will be checked
+[ ] | [ ] | [ ] | [ ]
+Final checks: Can the person handling the draft stop use immediately? [observed answer] Who has authority to restart affected use? [observed answer]
+
+Verified course plan date: 2026-10-21

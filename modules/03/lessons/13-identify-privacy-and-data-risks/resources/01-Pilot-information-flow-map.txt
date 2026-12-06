@@ -1,0 +1,35 @@
+AI Governance for Managers: Plan a Responsible AI Pilot — Lesson 13: Identify Privacy and Data Risks
+Resource: Pilot information-flow map
+Purpose: Adapt the fictional support-drafting map and route unanswered data questions without putting real case details in the worksheet.
+
+Use an organization-approved location for a real pilot map. Describe information by category; use fictional examples rather than copying customer records.
+
+FLOW ROW FIELDS
+Step | Information category | Source | People or systems with access | Destination or next action | Possible stored copy | Onward-sharing question | Retention question | Minimization or routing action | Confirmed by / status
+
+FICTIONAL SUPPORT-DRAFTING EXAMPLE
+Original ticket | Customer question, order and contact details | Customer ticket | Authorized support worker; confirm actual access | Support workspace and worker review | Original ticket | Who else can access the support record? | Which existing rule applies? | Do not copy identifiers into a general drafting prompt | Open
+Knowledge-base excerpt | Relevant delayed-delivery guidance | Approved knowledge base | Support worker | Proposed prompt, only if cleared for this tool | Submitted excerpt may remain with prompt | Is this material cleared for tool submission? | Is submitted material retained? | Use the smallest relevant, cleared excerpt | Open
+Proposed prompt | General delayed-delivery question and cleared excerpt | Worker-prepared input | Worker and drafting tool; confirm other access | Drafting tool | Prompt or conversation history may remain | Does a provider or other service receive it? | Are inputs, metadata, or histories retained, and for how long? | Exclude order number, phone number, and unnecessary case details | Open
+Generated draft | Proposed answer text | Drafting tool | Worker; confirm other access | Worker review | Tool history, export, or temporary copy may remain | Who can access or receive output? | How are output copies handled? | Avoid unnecessary exports and copies | Open
+Possible service records | Inputs, excerpts, outputs, or metadata, if recorded | Tool configuration; confirm | Confirm | Confirm processing and storage | History or diagnostic records; confirm | Are records shared with provider or other services? | What is recorded and for how long? | Obtain tool-specific answers before real-case use | Open
+Worker review | Draft, original ticket, approved article | Tool and support workspace | Authorized support worker | Support workflow | Temporary draft copy or ticket entry; confirm | Is the draft pasted or exported? | What happens to temporary copies? | Keep review in the approved workflow | Open
+Final response | Worker-approved reply | Support worker | Customer and authorized support access | Support channel | Support record | Who can view the final reply? | Which support-record rule applies? | Record final reply separately from the tool draft | Open
+
+PROPOSED INPUT BOUNDARY
+Permitted only if cleared: a fictional or permission-cleared example and the minimum approved knowledge-base excerpt needed for drafting.
+Do not enter by default: customer contact details, account numbers, payment information, health information, credentials, or a whole ticket.
+If the task requires information outside the approved boundary: use the manual route and raise the question for review.
+
+SPECIALIST QUESTION REGISTER
+Question | Suggested owner | Status / answer / decision date
+Which data categories and real examples, if any, are permitted for this tool? | Privacy specialist | Open
+Which knowledge-base material is cleared for submission? | Knowledge-base owner and privacy specialist | Open
+What inputs, outputs, excerpts, and metadata are recorded; where and for how long? | Privacy and security specialists | Open
+Who has access, and does a provider or other service receive information? | Security specialist | Open
+Does this setup raise contractual or jurisdiction-specific questions? | Legal specialist | Open
+
+TRACE CHECK
+Follow a proposed input to the draft, worker review, final response, and support record. Trace possible tool records separately. For each copy, identify access, storage, possible onward sharing, retention, and an owner for every open question.
+
+Verified course plan date: 2026-10-21

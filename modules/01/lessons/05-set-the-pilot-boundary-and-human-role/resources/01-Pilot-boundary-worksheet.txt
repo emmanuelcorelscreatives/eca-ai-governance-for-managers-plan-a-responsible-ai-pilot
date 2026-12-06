@@ -1,0 +1,40 @@
+AI Governance for Managers: Plan a Responsible AI Pilot — Lesson 5: Set the Pilot Boundary and Human Role
+Resource: Pilot boundary worksheet
+Purpose: Help a manager state and test a use-case boundary before requesting assistant-drafted work.
+
+WORKFLOW: ____________________
+
+ELIGIBLE WORK
+A case qualifies when: ____________________
+Approved source or material that must cover the answer: ____________________
+Assistant may produce: ____________________
+
+EXCLUDED WORK
+Requests or topics that must use the normal route: ____________________
+Rule for messages combining eligible and excluded work: ____________________
+
+ACTION LIMIT
+Actions the assistant must not take: ____________________
+
+HUMAN ROLE
+Role that checks every output against the request and approved source: ____________________
+What that person may do when a draft is wrong or unsupported: ____________________
+Role authorized to approve and send a routine response: ____________________
+Existing authorized roles for decisions outside routine responses: ____________________
+Manual route when a case or draft does not qualify: ____________________
+
+ROUTING CHECK
+Clearly eligible example: ____________________  Route: ____________________  Why: ____________________
+Clearly excluded example: ____________________  Route: ____________________  Why: ____________________
+Mixed or unsupported example: ____________________  Route: ____________________  Why: ____________________
+
+WORKED SUPPORT EXAMPLE
+Eligible: Routine product-use questions answered by an approved knowledge-base article. The assistant drafts a reply only.
+Excluded: Specialist complaints, account changes, payment decisions, and questions without an approved supporting article. Route a message containing both eligible and excluded requests through the normal process.
+Action limit: No automatic sending, account changes, payment or refund approvals, or actions in customer systems.
+Review: A trained support employee checks every draft against the customer's question and the approved article, then corrects or rejects it as needed. An employee authorized for routine replies approves and sends through the normal process.
+Reserved decisions: Account, payment, and specialist decisions remain with the roles already authorized for them.
+Eligible test: 'How do I turn on product alerts?' If an approved article covers the instructions and no account action is requested, a reviewed draft is permitted.
+Excluded test: 'Turn on alerts for me, and reverse last month's charge.' The account action and payment decision make the whole message ineligible for assistant drafting.
+
+Verified course plan date: 2026-10-21

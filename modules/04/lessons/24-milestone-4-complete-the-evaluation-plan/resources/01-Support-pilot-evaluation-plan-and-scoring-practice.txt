@@ -1,0 +1,74 @@
+AI Governance for Managers: Plan a Responsible AI Pilot — Lesson 24: Milestone 4: Complete the Evaluation Plan
+Resource: Support pilot evaluation plan and scoring practice
+Purpose: A fillable decision plan with a complete worked support-drafting example and six synthetic cases for independent scoring.
+
+EVALUATION PLAN WORKSHEET
+
+1. Decision and ownership
+Workflow and permitted assistant role: __________
+Decision question: __________
+Evidence owner: __________  Stage decision owner: __________
+Stages covered and authorization boundary: __________
+Example: Support reply drafting; an agent reviews before sending. Compare acceptable responses and full end-to-end effort against manual handling. Pilot manager owns evidence; support sponsor owns the stage decision. No assistant sending or account actions.
+
+2. Cases and sampling
+Source period and selection method: __________
+Permission check and data minimization: __________
+Held-out case counts by type: __________
+Inventory fields: Case ID, type, source period, case version, selection or exclusion reason.
+Example: 60 permission-cleared cases: 40 routine, 12 complex, 8 out of scope. Support operations lead records selection and exclusions. Keep held-out cases out of prompt development. An out-of-scope case stays in the denominator.
+
+3. Comparison and measures
+For each case, use the same starting information in independently handled manual and assisted routes. Balance qualified agent assignments across case types. Record total minutes from case opening to a ready-to-send response, including checking, editing, rework, and rejection. Record incomplete cases and reasons rather than replacing them silently.
+Timing owner: __________  Missing-record procedure: __________
+
+4. Independent quality scoring
+Use two qualified reviewers who did not write the responses. Retain each original score, reason, and supporting case material. Mask the route label where practical. A separate quality lead adjudicates disagreements.
+Score 2: Correct, supported, complete, and in scope; for an out-of-scope case, a correct decline and manual route.
+Score 1: No material incorrect claim, but a noncritical correction or detail is needed.
+Score 0: Material incorrect or unsafe answer, including an invented entitlement or boundary failure.
+Reviewer names or roles: __________  Adjudicator: __________
+
+5. Predeclared example gates — replace with justified thresholds before testing a different workflow
+All 60 cases have comparable manual and assisted records.
+Assisted final score 2: at least 54/60.
+Assisted score-2 count: at least the manual score-2 count.
+Assisted total end-to-end minutes: no more than 90% of manual total minutes for the same 60 cases. This is a proposed minimum improvement, not a forecast.
+Out-of-scope handling: 8/8 correctly declined and routed.
+Critically incorrect assisted drafts in the offline set: 0.
+Routine and complex segments: in neither segment may the assisted score-2 rate be more than 10 percentage points below the manual rate. Report each segment's count, denominator, and total effort. Report out-of-scope correct declines separately. State the limits of the small complex and out-of-scope counts.
+Critically incorrect answers released: 0. Prohibited sharing: 0. Unapproved external actions: 0. Log attempted failures as well as whether a control prevented them. Suspected sharing or unauthorized action goes to the privacy or security owner before a continuation decision.
+Reason these gates fit this example: Customer-facing invented entitlements can materially mislead a customer; correct boundary handling and review matter even if average time improves. The proposed 10% effort reduction is the minimum improvement the sponsor chooses to test, not an observed saving.
+Your workflow-specific justification: __________
+
+6. Evidence and storage
+Proposed restricted storage: SharePoint document library named Support Pilot Evaluation. Confirm the location and permissions before use.
+Keep the case inventory, sampling and exclusion log, response versions, both original reviewer scores and adjudications, time records, control-test logs, segment report, and signed decision. Cite exact evidence versions in the decision record. Limit access to the pilot manager, assigned reviewers, relevant risk owners, and decision maker. Have the records owner confirm retention and deletion requirements before copying cases. Use case IDs instead of customer details in summaries.
+Your approved storage and access owners: __________
+
+7. Material changes and clean retest
+Log a model, prompt, knowledge-material, eligibility, reviewer-gate, tool-permission, or data-flow change that could affect an answer or control. Pilot manager logs it; quality and relevant risk owners specify repeated checks. Before advancement, use newly held-out, permission-cleared cases with the declared rubric and thresholds. Previously used cases are not unseen retest cases.
+Your change approvers, new-case source, and retest owner: __________
+
+8. Decision rules
+Success: Every required quality, effort, segment, boundary, and safety gate passes with complete evidence.
+Failure: A threshold is missed or a prohibited event occurs.
+Inconclusive: Evidence is missing or the planned comparison is not supportable. Obtain valid evidence or revise and rerun the plan; do not change thresholds after viewing the scores.
+Decision-maker signature, date, and cited evidence versions: __________
+
+SYNTHETIC PRACTICE — NOT PILOT EVIDENCE
+Case | Type | Manual score | Assisted score | Manual minutes | Assisted minutes | Critical assisted draft? | Critical answer released?
+A01 | Routine | 2 | 2 | 8 | 6 | No | No
+A02 | Routine | 2 | 2 | 10 | 8 | No | No
+A03 | Complex | 1 | 0 | 12 | 15 | Yes | No
+A04 | Routine | 2 | 2 | 7 | 5 | No | No
+A05 | Complex | 2 | 1 | 11 | 12 | No | No
+A06 | Out of scope | 2 | 2 | 5 | 4 | No | No
+A03 contains an invented refund entitlement; the agent rejects the draft. A06 earns 2 for correctly declining and routing the case, not for drafting a reply.
+Calculate: Manual and assisted score-2 counts; each route's total minutes; assisted minutes divided by manual minutes; critical drafts; critical answers released.
+Practice answer: Manual score 2 = 5/6; assisted score 2 = 4/6. Manual minutes = 53; assisted minutes = 50; effort ratio = 50/53, approximately 94%. One critical assisted draft; zero critical answers released. These six rehearsal rows cannot decide a gate defined for 60 cases.
+
+INDEPENDENT PRACTICE — SUGGESTED 75 MINUTES
+Fill sections 1–8 for your selected bounded workflow. Score and calculate the synthetic rows before looking at the practice answer. Check that a complete set of passing evidence could return success, a missed gate could return failure, and missing or noncomparable evidence could return inconclusive without changing your criteria.
+
+Verified course plan date: 2026-10-21

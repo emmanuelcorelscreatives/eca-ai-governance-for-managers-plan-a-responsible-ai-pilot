@@ -1,0 +1,84 @@
+AI Governance for Managers: Plan a Responsible AI Pilot — Lesson 18: Milestone 3: Build the Risk Register
+Resource: Support-drafting pilot risk register and responsibility matrix
+Purpose: A copyable, illustrative two-tab worksheet with four material scenarios, owned controls, requested verification evidence, and decision handoffs.
+
+Create a spreadsheet named Support drafting pilot risks. These are planning examples, not observed pilot outcomes. Replace example judgments, roles, and dates for your own bounded pilot. Requested evidence must be collected and checked before it supports a risk decision.
+
+TAB 1: Risk register
+Columns: Scenario | Cause | Affected party | Consequence | Inherent likelihood and rationale | Inherent impact and rationale | Control | Control owner | Verification evidence | Residual risk | Review date | Escalation trigger
+
+Row 2
+Scenario: Privacy: prohibited customer identifiers entered
+Cause: A support worker pastes a free-text ticket containing contact details or an account number into the drafting tool.
+Affected party: Customer.
+Consequence: Information is exposed beyond the pilot's permitted use.
+Inherent likelihood and rationale: Medium; free-text tickets can contain direct identifiers.
+Inherent impact and rationale: High; exposure of customer information could be serious.
+Control: The intake worker removes direct identifiers before entering a permitted ticket and rejects a ticket that cannot be safely prepared.
+Control owner: Intake lead.
+Verification evidence: Sampled intake-check record and record of rejected entries; requested, not yet verified.
+Residual risk: Provisional medium; verification pending. Do not accept while a prohibited-data concern remains unresolved.
+Review date: 2026-09-15 (illustrative; replace with your scheduled review date).
+Escalation trigger: An identifier reaches the tool when it was not permitted; stop affected use and contact the intake lead and privacy lead immediately.
+
+Row 3
+Scenario: Accuracy: unsupported refund commitment
+Cause: A draft promises a refund not supported by approved policy.
+Affected party: Customer and support team.
+Consequence: Customer relies on a wrong commitment; the team must correct it.
+Inherent likelihood and rationale: Medium; a draft can contain an unsupported policy statement.
+Inherent impact and rationale: High; a wrong commitment can affect a customer and the business.
+Control: Before sending, the assigned support reviewer checks every proposed policy claim against the approved source and rejects or rewrites unsupported claims; the review lead checks that reviews occur.
+Control owner: Review lead.
+Verification evidence: Completed review records, rejected drafts, and approved policy source checked; requested, not yet verified.
+Residual risk: Provisional medium; verification pending.
+Review date: 2026-09-15 (illustrative; replace with your scheduled review date).
+Escalation trigger: An unsupported commitment is found in a sent reply; alert the review lead and pilot owner immediately.
+
+Row 4
+Scenario: Bias: less complete drafts for less formal English
+Cause: Drafts for tickets written in less formal English omit details found in comparable replies to clearly written tickets.
+Affected party: Customers whose tickets use less formal English.
+Consequence: Uneven completeness of support.
+Inherent likelihood and rationale: Medium; writing style varies across tickets.
+Inherent impact and rationale: Medium; missed details can harm service.
+Control: Reviewers check completeness and respectful tone against the same expectations across relevant case types, record deficiencies, and reject inadequate drafts.
+Control owner: Review lead.
+Verification evidence: Review records by case type, including deficiencies and rejections; requested, not yet verified.
+Residual risk: Provisional medium; verification pending.
+Review date: 2026-09-15 (illustrative; replace with your scheduled review date).
+Escalation trigger: A repeated pattern of incomplete replies for one case type; alert the review lead and pilot owner.
+
+Row 5
+Scenario: Misuse: ticket instruction redirects tool
+Cause: Incoming ticket text instructs the drafting tool to ignore the workflow or take an unauthorized action.
+Affected party: Customers and support team.
+Consequence: Misleading draft or attempted unauthorized action.
+Inherent likelihood and rationale: Medium; incoming ticket text comes from outside the team.
+Inherent impact and rationale: High; following the instruction could change the authorized workflow.
+Control: The technical administrator limits the tool to drafting, with no permission to change customer records or send replies. The support reviewer treats instructions within ticket text as customer content and flags drafts that follow them.
+Control owner: Technical administrator for permissions; review lead for the reviewer action.
+Verification evidence: Tool-permission record and reviewer records of flagged drafts; requested, not yet verified.
+Residual risk: Provisional medium; verification pending.
+Review date: 2026-09-15 (illustrative; replace with your scheduled review date).
+Escalation trigger: An out-of-scope permission is present, or a draft follows a malicious instruction; pause affected use and alert the technical administrator and pilot owner immediately.
+
+TAB 2: Responsibility matrix
+Columns: Activity | Does the work | Accountable owner | Record or decision | Escalation or handoff
+
+Prepare permitted ticket input | Intake worker | Intake lead | Intake-check and rejected-entry records | Prohibited-data concern to intake lead and privacy lead.
+Review and reject drafts | Assigned support reviewer, who may independently reject any draft | Review lead | Review record, checked policy source, and rejection reason | Rejected draft to support worker for correction or manual completion; serious issue to pilot owner.
+Complete manual fallback | Support worker completes the ticket without the drafting tool | Review lead | Manual handoff and completion record | Review lead assigns or confirms the handoff; unresolved ticket to pilot owner.
+Maintain drafting-only permissions | Technical administrator | Technical administrator | Permission record | Out-of-scope permission to pilot owner; pause affected use.
+Handle prohibited-data concern | Intake lead and privacy lead | Privacy lead for the specialist decision | Concern record and specialist decision | Keep affected use stopped pending the required decision.
+Coordinate risk escalation | Pilot owner | Pilot owner | Issue and action record | Refer specialist concerns to the relevant lead and unresolved operational risks to the sponsor.
+Decide on residual operational risk | Operations director, as sponsor | Operations director | Documented accept, revise, pause, or stop decision within pilot authority | Do not accept a prohibited input or unresolved specialist concern by sponsor signature alone.
+
+COPY-AND-CHECK PRACTICE — suggested time: 60 minutes
+1. Replace the example scenarios with at least one material privacy, accuracy, bias, and misuse scenario for your bounded pilot.
+2. For each row, write a cause, affected party, consequence, reasoned inherent likelihood and impact, observable control, named control owner, inspectable verification evidence, provisional residual-risk judgment, review date, and escalation trigger.
+3. Replace example dates and role names with your actual scheduled review and accountable people.
+4. Cross-check the tabs: the reviewer can reject independently; rejected work has a named manual-fallback owner; and residual-risk decisions have a named authority and any required specialist route.
+5. Leave a material risk open if its control, owner, evidence, or escalation route is missing. Do not treat requested evidence as evidence already collected.
+
+Verified course plan date: 2026-10-21

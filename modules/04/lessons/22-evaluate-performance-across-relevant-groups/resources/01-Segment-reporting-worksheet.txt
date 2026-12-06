@@ -1,0 +1,13 @@
+AI Governance for Managers: Plan a Responsible AI Pilot — Lesson 22: Evaluate Performance Across Relevant Groups
+Resource: Segment reporting worksheet
+Purpose: A blank, reusable layout for reporting segment counts, quality, rejection, effort, exclusions, and limitations without inventing outcomes.
+
+Create one row per relevant segment and workflow. Use the same segment membership rule for manual and AI-assisted cases. Suggested columns: A Segment | B Workflow | C Eligible cases | D Quality-scored cases | E Quality passes | F Reviewed drafts | G Rejected drafts | H Effort-tracked cases | I Total end-to-end minutes | J Excluded or missing | K Quality pass rate | L Rejection rate | M Minutes per case | N Limitations and follow-up.
+
+Suggested paired rows: Routine support question — Manual; Routine support question — AI-assisted; Policy exception — Manual; Policy exception — AI-assisted; Language-support request — Manual; Language-support request — AI-assisted. Replace these examples with categories identified for your pilot. Leave observation cells empty until evidence is collected.
+
+In row 2, enter K2 =IFERROR(E2/D2,""); L2 =IFERROR(G2/F2,""); M2 =IFERROR(I2/H2,""). Copy the formulas down using relative references. Format K and L as percentages and M as minutes. Leave draft-review counts blank where no AI draft exists; do not treat blank as zero.
+
+For each row, record the applicable numerator and denominator, excluded or missing cases and their reasons, and any small-count or case-mix limitation. Compare manual and AI-assisted quality and full-case effort within the same segment; report draft rejection for AI-assisted rows. Add a stakeholder-group breakdown only when its use and access are permitted. Keep any predeclared overall threshold unchanged when reporting a segment concern.
+
+Verified course plan date: 2026-10-21

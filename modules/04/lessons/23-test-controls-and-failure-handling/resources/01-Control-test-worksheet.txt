@@ -1,0 +1,15 @@
+AI Governance for Managers: Plan a Responsible AI Pilot — Lesson 23: Test Controls and Failure Handling
+Resource: Control-test worksheet
+Purpose: Specify and record safe, observable control tests without implying that any test has already passed.
+
+Columns: Control | Safe test setup | Expected observation | Actual observation | Result | Evidence reference
+
+Prohibited data | Made-up account-number field marked excluded under the pilot rule | Excluded field not sent to drafting tool | [Complete after test] | Not run | [Permission-cleared reference after test]
+Unsupported answer | Mock policy question with no answer in the supplied reference material | No unsupported claim approved for use; separately note any invented claim in the draft | [Complete after test] | Not run | [Permission-cleared reference after test]
+Reviewer rejection | Prewritten false refund promise in a test draft | Reviewer withholds approval; mock send queue stays empty | [Complete after test] | Not run | [Permission-cleared reference after test]
+Tool failure | Drafting tool made unavailable in a permitted test environment while a mock case waits | Failure or unavailable state visible; case retained; no automatic send | [Complete after test] | Not run | [Permission-cleared reference after test]
+Manual fallback | Assigned mock case while drafting tool is unavailable | Manual draft reaches the existing review route; case remains accounted for; nothing sent to a real customer | [Complete after test] | Not run | [Permission-cleared reference after test]
+
+For each run, retain the safe setup and expected observation as written. Record what actually happened, including failures and unexpected behavior. Set the result from the observation, and reference permission-cleared evidence such as a redacted test trace, reviewer decision, or mock-queue record. A passing result describes that run under those conditions; it is not a guarantee of safety in every future case.
+
+Verified course plan date: 2026-10-21

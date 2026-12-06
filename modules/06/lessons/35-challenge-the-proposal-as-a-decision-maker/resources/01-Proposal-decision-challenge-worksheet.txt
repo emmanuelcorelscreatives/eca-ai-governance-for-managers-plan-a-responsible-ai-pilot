@@ -1,0 +1,18 @@
+AI Governance for Managers: Plan a Responsible AI Pilot — Lesson 35: Challenge the Proposal as a Decision Maker
+Resource: Proposal decision challenge worksheet
+Purpose: Record decision-blocking questions, revision evidence, accountable owners, a weighted quality check, and mandatory gaps.
+
+Use this worksheet on a draft proposal, not as a pilot-performance score. For every section, enter a decision question, the gap it exposes, the exact revision or evidence needed, an owner, and a status: Open, Evidence supplied, or Resolved after review.
+
+Section | Suggested weight | Rating (0–4) | Decision question and gap | Required revision or evidence | Owner | Status
+Business case | 25% | | Are the baseline and assisted cases comparable? Does effort include review, corrections, rejection, and records? Are setup and recurring costs included? Are estimated capacity and cash savings distinguished? | | |
+Risk register | 25% | | Who owns each material risk and its control? Who can reject a draft and use the manual route? Who has authority to accept residual risk? | | |
+Evaluation plan | 25% | | Are ordinary, difficult, and out-of-scope cases represented? Are unsupported answers and rejection assessed? Could averages hide differences across relevant case types or groups? What are the sample limits? | | |
+Rollout and escalation | 20% | | Who pauses use after a guardrail failure? Who responds, and how does work continue manually? What are the stop criteria and the route for an inconclusive low-volume result? | | |
+Decision brief | 5% | | Does the request clearly identify the bounded authorization and the decision still to be made? | | |
+
+Rating guide: 0 = absent; 1 = major unanswered questions; 2 = partly specified but decision-relevant gaps remain; 3 = specified with reviewable supporting evidence; 4 = clear, complete, and readily auditable. Calculate the weighted score by multiplying each weight by its rating divided by 4, then adding the five results. In Google Sheets, if weights are percentages in B2:B6 and ratings are in C2:C6, use =SUMPRODUCT(B2:B6,C2:C6)/4 and format the result as a percentage. Suggested overall standard: at least 70%. This score does not grant approval.
+
+Mandatory decision-blocker check — mark each Resolved only after locating the answer in the revised proposal: (1) accountability and decision authority identified; (2) comparable baseline specified; (3) material risks have owners and verifiable controls; (4) stop criteria and pause authority specified. Keep the proposal open for revision if any item remains unresolved, regardless of its weighted score.
+
+Verified course plan date: 2026-10-21
