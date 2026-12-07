@@ -14,6 +14,10 @@ Produce a risk register and responsibility matrix with owned, verifiable control
 
 Your register connects each material risk to a person, a control and evidence.
 
+## Continuous pilot practice
+
+[Milestone 3: Assign and verify controls](../../../../practice/continuous-pilot/submission-template.md#m3--control-register). Use the continuous track’s charter and scoring guide, not this lesson’s standalone numbers.
+
 ## Next lesson
 
 Next, you’ll choose cases that can give those controls and the proposed benefit a fair test.

@@ -14,6 +14,10 @@ Prepare a baseline scorecard and auditable cost-and-value hypothesis with an acc
 
 Your business case shows what is known, what is forecast and who owns the hoped-for benefit.
 
+## Continuous pilot practice
+
+[Milestone 2: Make value honest](../../../../practice/continuous-pilot/submission-template.md#m2--comparable-business-case). Use the continuous track’s charter and scoring guide, not this lesson’s standalone numbers.
+
 ## Next lesson
 
 Next, you’ll examine what information enters and leaves the proposed workflow.

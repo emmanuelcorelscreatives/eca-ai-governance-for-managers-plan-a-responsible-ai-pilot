@@ -66,6 +66,10 @@ Expected results in exercises are expectations, not a claim that a test was exec
 - [35. Challenge the Proposal as a Decision Maker](modules/06/lessons/35-challenge-the-proposal-as-a-decision-maker/README.md)
 - [36. Present the Proposal and Next Decision](modules/06/lessons/36-present-the-proposal-and-next-decision/README.md)
 
+## Continuous practice track
+
+[Follow one fictional support pilot through all six milestones](practice/continuous-pilot/README.md). Use the fixed charter, case evidence, incident cards and 100-point rubric to practice a sponsor decision without a live system.
+
 ## Planning consistency
 
 Read [Keeping your pilot proposal consistent](COHERENCE.md) before combining milestone worksheets. The lessons use independent examples with different sample sizes, rubrics, periods and thresholds.

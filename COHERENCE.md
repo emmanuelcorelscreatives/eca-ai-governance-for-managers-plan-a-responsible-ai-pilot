@@ -8,6 +8,10 @@ The course uses several **independent teaching examples** to demonstrate plannin
 - Lesson 20's four-criterion quality rubric and illustrative target differ from Lesson 24's three-level rubric and worked thresholds. Select one approved rubric for your own evaluation, retain its version, and preserve original scores if it changes.
 - Lesson 31's stage-specific minimums and Lesson 32's illustrative final decision limits are examples, not interchangeable approval requirements. Put your chosen stage gates, counts, windows, budget, reviewer capacity and decision authority in one authoritative proposal.
 
+## Optional continuous track
+
+[Harbor Support](practice/continuous-pilot/README.md) gives you one separate, fixed charter with reconciled inputs for all six milestones. Use its own case counts and gates when checking the worked answers, not the standalone lesson assumptions.
+
 ## Your authoritative fields
 
 Before collecting results, record the approved workflow and exclusions; baseline and pilot population; scoring rubric and version; quality threshold; measurement window; full staff effort including review and rework; missing-record treatment; risk limits; budget and cost period; minimum observations at each gate; decision owner; and manual fallback.
