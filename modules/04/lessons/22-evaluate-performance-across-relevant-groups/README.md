@@ -10,6 +10,10 @@ Plan segment-level reporting of quality, rejection and effort while stating smal
 
 - [Segment reporting worksheet](resources/01-Segment-reporting-worksheet.txt) — A blank, reusable layout for reporting segment counts, quality, rejection, effort, exclusions, and limitations without inventing outcomes.
 
+## Checked formula companion
+
+- [Missing-data guards and worked expectations](practice/README.md)
+
 ## Check your understanding
 
 Segment results can flag concerns, while small samples limit what you can conclude.
