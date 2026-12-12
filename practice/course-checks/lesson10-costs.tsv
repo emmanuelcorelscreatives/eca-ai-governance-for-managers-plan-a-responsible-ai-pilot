@@ -1,0 +1,14 @@
+Cost line	Timing	Quantity	Unit	Rate	Cycles	Cost	Estimate owner	Basis	Budget type
+Integration setup	One-time	12	hours	75.00	1	900.00	Engineering lead	Staffing estimate	Staff time
+Training preparation	One-time	4	hours	65.00	1	260.00	Team lead	Staffing estimate	Staff time
+Training attendance	One-time	7.5	person-hours	55.00	1	412.50	Team lead	5 people × 1.5 hours	Staff time
+Vendor setup	One-time	1	charge	150.00	1	150.00	Procurement	Charge to confirm	New spend
+Licenses	Monthly	4	seats	30.00	1	120.00	Procurement	Price and terms to confirm	New spend
+Billable usage	Monthly	1200	runs	0.08	1	96.00	Technology lead	240 drafts × assumed 5 runs	New spend
+Storage	Monthly	1	month	40.00	1	40.00	Operations lead	Monthly estimate	New spend
+Output review	Monthly	16	hours	60.00	1	960.00	Support lead	240 drafts × 4 minutes ÷ 60	Staff time
+Extra corrections	Monthly	8	hours	60.00	1	480.00	Support lead	240 drafts × assumed 25% × 8 additional minutes ÷ 60	Staff time
+Technical support	Monthly	6	hours	70.00	1	420.00	Technology lead	Staffing estimate	Staff time
+Evaluation preparation and scoring	One-time	8	hours	75.00	1	600.00	Evaluation lead	Staffing estimate	Staff time
+Evidence checking	Monthly	10	hours	65.00	1	650.00	Analyst	Staffing estimate	Staff time
+Specialist consultation	One-time	3	hours	100.00	1	300.00	Specialist lead	Staffing estimate	Staff time

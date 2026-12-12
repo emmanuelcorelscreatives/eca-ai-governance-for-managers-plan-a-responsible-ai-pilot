@@ -73,3 +73,11 @@ Expected results in exercises are expectations, not a claim that a test was exec
 ## Planning consistency
 
 Read [Keeping your pilot proposal consistent](COHERENCE.md) before combining milestone worksheets. The lessons use independent examples with different sample sizes, rubrics, periods and thresholds.
+
+## Offline material checks
+
+[All36 lesson practice and acceptance map](MATERIAL-READINESS.md) links concrete tasks, expected results and evidence limits. [Calculation checks](practice/course-checks/README.md) cover the original independent examples without changing Harbor’s separate synthetic track.
+
+## Important formula errata
+
+Before copying formula demonstrations from lessons 7, 21 or 22, read [the learner errata](LEARNER-ERRATA.md). Existing lesson teaching may still show the older expressions; the erratum distinguishes corrected worksheets from unverified audio and displayed pixels.

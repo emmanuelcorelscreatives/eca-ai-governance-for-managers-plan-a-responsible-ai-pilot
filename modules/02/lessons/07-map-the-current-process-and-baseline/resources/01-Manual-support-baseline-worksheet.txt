@@ -2,6 +2,8 @@ AI Governance for Managers: Plan a Responsible AI Pilot — Lesson 7: Map the Cu
 Resource: Manual support baseline worksheet
 Purpose: Provide a reusable three-tab template for recording comparable manual cases without supplying invented observations.
 
+Offline worksheet update: use the guarded formulas below in place of the shorter demonstration formulas. The measurement definitions and columns are unchanged.
+
 Create three Google Sheets tabs named Rules, Case log, and Daily tally. Keep observed case entries blank until collection.
 
 RULES — columns: Field | Recording rule
@@ -25,8 +27,9 @@ Consistency check | Ask a second person to apply the rules to the same manual ca
 CASE LOG — row 1, columns A through S:
 Case ID | Received | Eligible | Case type | Start | Sent | Triage min | Draft min | Review min | Rework min | Send min | Active min | Elapsed min | Review rounds | Rework rounds | Quality sampled | Quality pass | Issue category | Exclusion reason
 Use a case code linked to the original record in the approved support system. Enter one row for each considered case; record an exclusion reason when Eligible is No. Use Yes or No consistently for eligibility and sampling. For an eligible case not yet sent, leave Sent blank. Enter phase minutes only from observed active work and avoid overlapping categories. Enter 0 for completed cases with no review or rework rounds. Leave Quality pass blank if Quality sampled is No.
-In L2 enter: =IF(OR(C2<>"Yes",F2=""),"",SUM(G2:K2))
-In M2 enter: =IF(OR(B2="",F2=""),"",ROUND((F2-B2)*1440,1))
+In L2 enter: =IF(OR(C2<>"Yes",F2="",COUNT(G2:K2)<>5),"",IF(MIN(G2:K2)<0,"",SUM(G2:K2)))
+In M2 enter: =IF(COUNT(B2,F2)<>2,"",IF(F2<B2,"",ROUND((F2-B2)*1440,1)))
+Unknown phase effort must remain blank, not a partial total. Enter measured numeric 0 only when the phase did not occur. Negative phase minutes or reversed/missing/non-numeric timestamps return blank for investigation, not a zero-duration case. Timestamp serials must represent the same time zone; this formula cannot validate that or prove eligibility. Keep missing/invalid records visible and do not exclude them to improve the average.
 Format Received, Start, and Sent as date-and-time cells, and copy formulas down as case rows are added. Check any active-minute total greater than elapsed minutes for overlapping phases or timestamp errors.
 
 DAILY TALLY — row 1:

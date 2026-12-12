@@ -5,6 +5,7 @@ Purpose: Reusable 30-day cost calculator with a worked example and estimate-owne
 Make columns A:J: Cost line | Timing | Quantity | Unit | Rate | Cycles | Cost | Estimate owner | Basis | Budget type. Enter each cost on its own row. Cost = Quantity × Rate × Cycles. Use a quantity and rate with matching units. Use 1 cycle for one-time work; for a monthly line, use the number of months being estimated. Budget type is either New spend or Staff time.
 
 WORKED EXAMPLE — hypothetical 30-day support-drafting pilot, 240 drafts:
+The leading number on each line below is a spreadsheet ROW LABEL, not a column-A value. For example, row 2 has A2=Integration setup, B2=One-time, C2=12, D2=hours, E2=75, F2=1, G2 calculated as 900, H2=Engineering lead, I2=Staffing estimate, J2=Staff time. Do not paste the leading 2 into A2 and shift every field right. Enter rates/quantities as numbers and apply currency formatting separately. A clean tab-separated A:J copy is in the repository at practice/course-checks/lesson10-costs.tsv; the first line is the header and the following 13 lines fill rows 2–14.
 2 | Integration setup | One-time | 12 | hours | $75.00 | 1 | $900.00 | Engineering lead | Staffing estimate | Staff time
 3 | Training preparation | One-time | 4 | hours | $65.00 | 1 | $260.00 | Team lead | Staffing estimate | Staff time
 4 | Training attendance | One-time | 7.5 | person-hours | $55.00 | 1 | $412.50 | Team lead | 5 people × 1.5 hours | Staff time

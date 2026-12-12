@@ -6,6 +6,10 @@
 
 Plan segment-level reporting of quality, rejection and effort while stating small-sample and data-protection limitations.
 
+## Formula correction — read before copying from the lesson
+
+The existing lesson teaching contains an older formula demonstration. Use the [learner errata and exact guarded formulas](../../../../LEARNER-ERRATA.md) with the corrected worksheet below. This notice does not claim that video/audio/pixels or public downloads have been updated.
+
 ## Materials
 
 - [Segment reporting worksheet](resources/01-Segment-reporting-worksheet.txt) — A blank, reusable layout for reporting segment counts, quality, rejection, effort, exclusions, and limitations without inventing outcomes.

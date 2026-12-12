@@ -2,13 +2,15 @@ AI Governance for Managers: Plan a Responsible AI Pilot — Lesson 21: Compare t
 Resource: Completed-workflow comparison worksheet
 Purpose: A blank case-level structure and comparison checklist for recording comparable manual and AI-assisted work without presenting hypothetical results as evidence.
 
+Offline worksheet update: use the guarded formulas below in place of the shorter demonstration formulas. The measurement definitions and columns are unchanged.
+
 Create two Google Sheets tabs: Cases and Summary.
 
 Cases, row 1: A Case ID; B Path; C Case type; D Complexity; E Channel; F Intake week; G Match group; H Included; I Start; J Finish; K Initial staff minutes; L Reviewer minutes; M Correction minutes; N Handoff minutes; O Records minutes; P Total staff minutes; Q Draft seconds; R Quality score; S Quality result; T Elapsed minutes; U Exclusion reason.
 
 Use one row per case. Enter Manual or AI-assisted in Path. Apply the same predeclared eligibility, complexity, matching, timing, and exclusion rules to both paths. Enter Yes in Included only under those rules. Retain excluded rows and their reasons. For K through O, use numeric zero when an activity did not occur and leave the field blank when its duration is unknown. Do not treat Q, tool draft-generation seconds, as completed staff effort. Use the previously defined independent quality rubric for R and S.
 
-In P2 enter =IF(COUNT(K2:O2)<5,"",SUM(K2:O2)). In T2 enter =IF(OR(I2="",J2=""),"",(J2-I2)*1440). Copy both formulas down. Set I and J to display date and time. Apply the same declared rule for waiting periods and the same start and finish events to comparable cases.
+In P2 enter =IF(COUNT(K2:O2)<>5,"",IF(MIN(K2:O2)<0,"",SUM(K2:O2))). In T2 enter =IF(COUNT(I2,J2)<>2,"",IF(J2<I2,"",(J2-I2)*1440)). Missing/non-numeric/negative effort or reversed timestamps return blank for investigation, not a valid measurement. Retain the case and explain the invalid record; the formula does not check matching, eligibility or time-zone consistency. Copy both formulas down. Set I and J to display date and time. Apply the same declared rule for waiting periods and the same start and finish events to comparable cases.
 
 Summary: B1 Manual; C1 AI-assisted. A2 Included cases; A3 Average total staff minutes; A4 Average reviewer minutes; A5 Quality pass rate. In B2 enter =COUNTIFS(Cases!B2:B,"Manual",Cases!H2:H,"Yes"). For C2, replace Manual with AI-assisted. Populate average and pass-rate cells only after checking that every included case has the required effort and independent quality records. Use the declared measurement window, denominator, quality threshold, and decision rules.
 

@@ -8,7 +8,7 @@ Identify relevant groups or case types and formulate risks of uneven output qual
 
 ## Materials
 
-No separate downloadable resource is attached to this lesson in the saved curriculum. Follow the lesson and the surrounding module materials.
+No separate downloadable resource was attached in the saved curriculum. A new local [scored offline practice supplement](practice/README.md) now provides a fictional task and worked checks; it is not an original lesson download.
 
 ## Check your understanding
 
