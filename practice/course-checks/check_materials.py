@@ -2,23 +2,39 @@
 import csv
 from decimal import Decimal as D
 from fractions import Fraction as F
+from math import isfinite
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 
 
+def finite_number(value):
+    """A bounded measurement, not a boolean or NaN/Infinity sentinel."""
+    if isinstance(value, bool):
+        return False
+    if isinstance(value, D):
+        return value.is_finite()
+    if isinstance(value, (int, F)):
+        return True
+    return isinstance(value, float) and isfinite(value)
+
+
 def active_minutes(eligible, sent, phases):
     if eligible != 'Yes' or sent is None or len(phases) != 5:
         return None
-    if any(not isinstance(x, (int, float, D, F)) or x < 0 for x in phases):
+    if any(not finite_number(x) or x < 0 for x in phases):
         return None
-    return sum(phases)
+    total = sum(phases)
+    return total if finite_number(total) else None
 
 
 def elapsed_minutes(start, finish):
-    if not all(isinstance(x, (int, float, D, F)) for x in (start, finish)):
+    if not all(finite_number(x) for x in (start, finish)):
         return None
-    return None if finish < start else round((finish-start)*1440, 1)
+    if finish < start:
+        return None
+    minutes = (finish-start)*1440
+    return round(minutes, 1) if finite_number(minutes) else None
 
 
 def rubric20(scores):

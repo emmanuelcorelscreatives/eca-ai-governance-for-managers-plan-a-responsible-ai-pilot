@@ -80,3 +80,5 @@ from evidence, not placeholders. Preserve source versions, original reviewer
 scores, negative tests and unknowns. Test fallback and independent review before
 real use; a document, calendar or passing rubric score never authorizes a stage.
 See [the fullcourse practice map](../../MATERIAL-READINESS.md) for all36lessons.
+
+The optional Python effort/timestamp reference functions reject boolean values and non-finite numeric sentinels (`NaN`, positive or negative infinity) as unknown/invalid, returning `None` rather than a measured duration. Preserve the input problem for investigation; do not include it in an average as zero. This is a Python input-validation rule, not a claim about native spreadsheet special-value handling.
